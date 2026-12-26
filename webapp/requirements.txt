@@ -1,0 +1,5 @@
+streamlit>=1.40
+ai-edge-litert
+numpy
+opencv-python-headless
+Pillow
